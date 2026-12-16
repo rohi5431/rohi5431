@@ -112,9 +112,9 @@ A full-stack stock market simulation platform with live market data, portfolio t
 
 </div>
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="33.33%">
       <h3>LeetCode</h3>
       <a href="https://leetcode.com/u/_rohi5431/">
         <img src="https://img.shields.io/badge/View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
@@ -124,7 +124,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
       <p>Easy: 262 · Medium: 461 · Hard: 108</p>
       <p>Global Rank: 64,437</p>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33.33%">
       <h3>GeeksforGeeks</h3>
       <a href="https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity">
         <img src="https://img.shields.io/badge/View_Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
@@ -136,7 +136,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
       <p>Longest Streak: 83 days</p>
       <p>POTDs: 88</p>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33.33%">
       <h3>CodeChef</h3>
       <a href="https://www.codechef.com/users/kind_cast_97">
         <img src="https://img.shields.io/badge/View_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
