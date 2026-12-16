@@ -125,15 +125,24 @@ A full-stack stock market simulation platform with live market data, portfolio t
 </p>
 
 <p align="center"><sub>Statistics are based on the profile screenshots shared and may change. The LeetCode performance card is generated dynamically; visit each platform profile for the latest figures.</sub></p>
-## Connect
 
-- LinkedIn: [rohit-kumar-3707382a2](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
-- Email: [rohitk60316@gmail.com](mailto:rohitk60316@gmail.com)
+
+<h2 align="center">Let's Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohit-kumar-3707382a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:rohitk60316@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"/>
+  </a>
+</p>
 
 ---
 
 <div align="center">
 
-*Learning by building. Focused on reliable software, thoughtful system design, and useful AI.*
+*Building reliable software. Learning continuously. Solving meaningful problems.*
 
 </div>
