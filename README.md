@@ -98,6 +98,12 @@ Participated in the Vibe2Ship event. The participation certificate is available 
   </a>
 </p>
 
+### Additional Repository Reference
+
+[Last-Minute Life Saver — GitHub README](https://github.com/rohi5431/Last-Minute-Life-Savers/blob/main/README.md)
+
+*Linked as a repository reference, not listed as an individual project.*
+
 ## Engineering Focus
 
 - Designing maintainable APIs and modular backend services.
