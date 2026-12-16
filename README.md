@@ -122,6 +122,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
     </tr>
   </tbody>
 </table>
+
 ## Competitive Programming & Problem Solving
 
 <div align="center">
