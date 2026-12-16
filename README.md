@@ -107,49 +107,41 @@ A full-stack stock market simulation platform with live market data, portfolio t
 ### LeetCode Performance
 
 <a href="https://leetcode.com/u/_rohi5431/">
-  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest" alt="Rohit's LeetCode statistics" width="760"/>
+  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest" alt="Rohit's LeetCode statistics" width="680"/>
 </a>
 
 </div>
 
-<table width="1000" cellpadding="18">
+<table width="1000" cellpadding="8">
   <tr>
     <td align="center" width="333">
-      <h2>LeetCode</h2>
+      <h3>LeetCode</h3>
       <a href="https://leetcode.com/u/_rohi5431/">
         <img src="https://img.shields.io/badge/VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
       </a>
-      <h1>831</h1>
-      <strong>Problems Solved</strong>
-      <hr/>
-      <p><strong>Contest Rating</strong><br/>1,860 · Knight</p>
-      <p><strong>Difficulty Breakdown</strong><br/>Easy 262 · Medium 461 · Hard 108</p>
-      <p><strong>Global Rank</strong><br/>64,437</p>
+      <h2>831 Solved</h2>
+      <p><strong>Rating:</strong> 1,860 · Knight</p>
+      <p>Easy 262 · Medium 461 · Hard 108</p>
+      <p><strong>Global Rank:</strong> 64,437</p>
     </td>
     <td align="center" width="333">
-      <h2>GeeksforGeeks</h2>
+      <h3>GeeksforGeeks</h3>
       <a href="https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity">
         <img src="https://img.shields.io/badge/VIEW_PROFILE-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
       </a>
-      <h1>226</h1>
-      <strong>Problems Solved</strong>
-      <hr/>
-      <p><strong>Coding Score</strong><br/>752</p>
-      <p><strong>Difficulty Breakdown</strong><br/>Basic 24 · Easy 59<br/>Medium 129 · Hard 14</p>
-      <p><strong>Longest Streak</strong><br/>83 days</p>
-      <p><strong>POTDs Solved</strong><br/>88</p>
+      <h2>226 Solved</h2>
+      <p><strong>Coding Score:</strong> 752</p>
+      <p>Basic 24 · Easy 59 · Medium 129 · Hard 14</p>
+      <p><strong>Longest Streak:</strong> 83 days · <strong>POTDs:</strong> 88</p>
     </td>
     <td align="center" width="333">
-      <h2>CodeChef</h2>
+      <h3>CodeChef</h3>
       <a href="https://www.codechef.com/users/kind_cast_97">
         <img src="https://img.shields.io/badge/VIEW_PROFILE-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
       </a>
-      <h1>2★</h1>
-      <strong>Two-Star Coder</strong>
-      <hr/>
-      <p><strong>Username</strong><br/>kind_cast_97</p>
-      <p><strong>Contest Rating</strong><br/>1,402</p>
-      <p><strong>Division</strong><br/>3</p>
+      <h2>2★</h2>
+      <p><strong>Username:</strong> kind_cast_97</p>
+      <p><strong>Rating:</strong> 1,402 · <strong>Division:</strong> 3</p>
     </td>
   </tr>
 </table>
