@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="440" viewBox="0 0 340 440">
+<rect x="1" y="1" width="338" height="438" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="1" y="1" width="338" height="7" rx="4" fill="#16834a"/>
+<text x="170" y="48" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700" fill="#182230">GeeksforGeeks</text>
+<rect x="82" y="68" width="176" height="38" rx="7" fill="#16834a"/>
+<text x="170" y="93" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#ffffff">VIEW PROFILE</text>
+<text x="170" y="169" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750" fill="#17212f">226</text>
+<text x="170" y="195" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#64748b">PROBLEMS SOLVED</text>
+<line x1="28" y1="218" x2="312" y2="218" stroke="#e2e8f0"/>
+<text x="170" y="253" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#334155">Coding Score</text>
+<text x="170" y="276" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" fill="#475569">752</text>
+<text x="170" y="315" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#334155">Difficulty Breakdown</text>
+<text x="170" y="338" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#475569">Basic 24  ·  Easy 59</text>
+<text x="170" y="359" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#475569">Medium 129  ·  Hard 14</text>
+<text x="170" y="393" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#334155">83-day streak  ·  88 POTDs</text>
+</svg>
