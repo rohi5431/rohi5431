@@ -102,9 +102,9 @@ A full-stack stock market simulation platform with live market data, portfolio t
 
 ## Problem Solving
 
-<div align="center">
-
 ### LeetCode
+
+<div align="center">
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest)](https://leetcode.com/u/_rohi5431/)
 
@@ -117,15 +117,34 @@ A full-stack stock market simulation platform with live market data, portfolio t
 | Medium | 461 |
 | Hard | 108 |
 | Contest rating | **1,860** |
-| Contest rank level | **Knight** |
+| Contest rank | **Knight** |
 | Global ranking | 64,437 |
 | Top percentile | 6.15% |
 | Contests attended | 16 |
 
-*Stats captured from my LeetCode profile screenshot. Live profile: [@_rohi5431](https://leetcode.com/u/_rohi5431/). Counts and rankings may change.*
+### GeeksforGeeks
 
-- GeeksforGeeks: [Profile](https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity)
+| Metric | Result |
+| --- | ---: |
+| Coding score | **752** |
+| Problems solved | **226** |
+| Basic | 24 |
+| Easy | 59 |
+| Medium | 129 |
+| Hard | 14 |
+| Longest streak | **83 days** |
+| POTDs solved | 88 |
+| Submissions in 2026 | 71 |
 
+Profile: [GeeksforGeeks](https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity)
+
+### CodeChef
+
+| Platform | Achievement |
+| --- | --- |
+| CodeChef | **2★ (Two-Star)** |
+
+*LeetCode and GeeksforGeeks figures are based on the profile screenshots shared. Statistics and rankings may change over time.*
 ## Connect
 
 - LinkedIn: [rohit-kumar-3707382a2](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
