@@ -18,7 +18,7 @@ Building reliable backend systems, real-time products, and practical AI applicat
 
 I’m a Computer Science and Engineering student at **IIIT Nagpur (2027)** interested in software engineering, backend development, distributed systems, and applied AI.
 
-I enjoy designing systems that go beyond basic CRUD applications—from asynchronous job processing and real-time collaboration to document intelligence and LLM-powered workflows.
+I enjoy designing systems that go beyond basic CRUD applications—from asynchronous job processing and real-time collaboration to document intelligence and secure file workflows.
 
 - **Backend:** Python, FastAPI, Node.js, Express.js, REST APIs, WebSockets
 - **Distributed systems:** Redis, BullMQ, Celery, queues, background workers, event-driven workflows
@@ -28,13 +28,55 @@ I enjoy designing systems that go beyond basic CRUD applications—from asynchro
 
 ## Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [ContextRAG](https://github.com/rohi5431/enterprise-document-intelligence-rag) | Document intelligence platform with OCR, layout-aware ingestion, hybrid retrieval, reranking, conversational querying, and cited answers. | FastAPI, Python, Qdrant, BM25, OCR, LLMs |
-| [SyncSpace](https://github.com/rohi5431/syncspace) | Multi-tenant collaboration workspace for real-time document editing, project management, and team workflows. | NestJS, Yjs, WebSockets, PostgreSQL, Redis |
-| [Distributed Job Queue](https://github.com/rohi5431/Distributed-Job-Queue) | Asynchronous job processing with worker execution, priority scheduling, retries, dead-letter handling, live monitoring, and AI-assisted failure diagnosis. | Node.js, BullMQ, Redis, Socket.IO, Gemini |
-| [VisionGuard](https://github.com/rohi5431/VisionGuard) | Video intelligence pipeline combining object tracking, spatial/temporal rules, vision-language verification, and semantic incident retrieval. | Python, YOLO, ByteTrack, VLMs, Qdrant |
-| [LeadPilot AI](https://github.com/rohi5431/LeadPilot_AI) | AI-assisted lead qualification and prioritization that turns enquiries into structured sales insights and call preparation. | FastAPI, React, TypeScript, Gemini |
+### 1. [ContextRAG — Enterprise Document Intelligence](https://github.com/rohi5431/enterprise-document-intelligence-rag)
+
+An enterprise document intelligence platform that processes digital and scanned documents and supports context-aware question answering with source citations.
+
+- Document ingestion with OCR, layout analysis, and structure-aware chunking.
+- Hybrid retrieval combining dense search, BM25, rank fusion, and reranking.
+- Conversational retrieval and grounded answer generation.
+
+**Stack:** Python · FastAPI · Qdrant · PyMuPDF · PaddleOCR · OpenCV · LLMs
+
+### 2. [SyncSpace — Real-Time Collaboration Platform](https://github.com/rohi5431/syncspace)
+
+A multi-tenant collaboration workspace for teams to edit documents, manage projects, assign tasks, and collaborate in real time.
+
+- Real-time collaborative editing using Yjs and WebSockets.
+- Organization/workspace-oriented collaboration workflows.
+- Backend infrastructure for persistence, messaging, and asynchronous processing.
+
+**Stack:** NestJS · Yjs · WebSockets · PostgreSQL · Redis · BullMQ
+
+### 3. [Zero-Trust File Sharing System](https://github.com/rohi5431/Encrypted-file-sharing-system)
+
+A secure file-sharing application focused on encrypted storage, controlled access, and security monitoring.
+
+- AES-based file encryption and secure file access.
+- JWT authentication, Google OAuth, RBAC, and OTP-based sharing.
+- AI-assisted data-loss prevention and anomaly alerts.
+
+**Stack:** Node.js · Express.js · React · MongoDB · AWS S3 · JWT · AES-256 · Socket.IO
+
+### 4. [Asynchronous Job Processing Platform](https://github.com/rohi5431/Distributed-Job-Queue)
+
+A distributed background job platform for reliable asynchronous execution, monitoring, and failure handling.
+
+- Queue-based processing with worker execution and priority scheduling.
+- Retry handling and dead-letter queue for failed jobs.
+- Real-time job monitoring and AI-assisted failure diagnosis.
+
+**Stack:** Node.js · BullMQ · Redis · Socket.IO · Google Gemini
+
+### 5. [AI-Powered Stock Market Simulator](https://github.com/rohi5431/stockmarket)
+
+A full-stack stock market simulation platform with live market data, portfolio tracking, and machine-learning-based insights.
+
+- Real-time market data streaming and portfolio management.
+- ML-based trading signals and anomaly detection.
+- Separate FastAPI inference service integrated with the application backend.
+
+**Stack:** React · Node.js · FastAPI · MongoDB · Redis · Scikit-learn · Socket.IO
 
 ## Engineering Focus
 
