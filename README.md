@@ -109,9 +109,12 @@ A full-stack stock market simulation platform with live market data, portfolio t
       <a href="https://leetcode.com/u/_rohi5431/">
         <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
       </a>
+      <br/>
+      <a href="https://leetcode.com/u/_rohi5431/">
+        <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest" alt="LeetCode stats card"/>
+      </a>
       <h2>831 Solved</h2>
-      <p><b>Rating:</b> 1,860</p>
-      <p><b>Rank:</b> Knight</p>
+      <p><b>Rating:</b> 1,860 · <b>Knight</b></p>
       <p>Easy: 262 · Medium: 461 · Hard: 108</p>
       <p>Global Rank: 64,437</p>
     </td>
@@ -140,7 +143,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
   </tr>
 </table>
 
-*Statistics are based on the profile screenshots shared and may change. Visit each platform profile for the latest figures.*
+*Statistics are based on the profile screenshots shared and may change. The LeetCode stats card is generated dynamically; visit each platform profile for the latest figures.*
 ## Connect
 
 - LinkedIn: [rohit-kumar-3707382a2](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
