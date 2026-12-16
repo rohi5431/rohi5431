@@ -102,7 +102,28 @@ A full-stack stock market simulation platform with live market data, portfolio t
 
 ## Problem Solving
 
-- LeetCode: [@_rohi5431](https://leetcode.com/u/_rohi5431/)
+<div align="center">
+
+### LeetCode
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest)](https://leetcode.com/u/_rohi5431/)
+
+</div>
+
+| Metric | Result |
+| --- | ---: |
+| Problems solved | **831** |
+| Easy | 262 |
+| Medium | 461 |
+| Hard | 108 |
+| Contest rating | **1,860** |
+| Contest rank level | **Knight** |
+| Global ranking | 64,437 |
+| Top percentile | 6.15% |
+| Contests attended | 16 |
+
+*Stats captured from my LeetCode profile screenshot. Live profile: [@_rohi5431](https://leetcode.com/u/_rohi5431/). Counts and rankings may change.*
+
 - GeeksforGeeks: [Profile](https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity)
 
 ## Connect
