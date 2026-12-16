@@ -102,16 +102,22 @@ A full-stack stock market simulation platform with live market data, portfolio t
 
 ## Competitive Programming & Problem Solving
 
+<div align="center">
+
+### LeetCode Performance
+
+<a href="https://leetcode.com/u/_rohi5431/">
+  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest" alt="Rohit's LeetCode statistics" width="700"/>
+</a>
+
+</div>
+
 <table>
   <tr>
     <td align="center" width="33%">
       <h3>LeetCode</h3>
       <a href="https://leetcode.com/u/_rohi5431/">
-        <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
-      </a>
-      <br/>
-      <a href="https://leetcode.com/u/_rohi5431/">
-        <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Baloo&ext=contest" alt="LeetCode stats card"/>
+        <img src="https://img.shields.io/badge/View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
       </a>
       <h2>831 Solved</h2>
       <p><b>Rating:</b> 1,860 · <b>Knight</b></p>
@@ -121,7 +127,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
     <td align="center" width="33%">
       <h3>GeeksforGeeks</h3>
       <a href="https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity">
-        <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
+        <img src="https://img.shields.io/badge/View_Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
       </a>
       <h2>226 Solved</h2>
       <p><b>Coding Score:</b> 752</p>
@@ -133,7 +139,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
     <td align="center" width="33%">
       <h3>CodeChef</h3>
       <a href="https://www.codechef.com/users/kind_cast_97">
-        <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
+        <img src="https://img.shields.io/badge/View_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
       </a>
       <h2>2★</h2>
       <p><b>Username:</b> kind_cast_97</p>
@@ -143,7 +149,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
   </tr>
 </table>
 
-*Statistics are based on the profile screenshots shared and may change. The LeetCode stats card is generated dynamically; visit each platform profile for the latest figures.*
+*Statistics are based on the profile screenshots shared and may change. The LeetCode performance card is generated dynamically; visit each platform profile for the latest figures.*
 ## Connect
 
 - LinkedIn: [rohit-kumar-3707382a2](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
