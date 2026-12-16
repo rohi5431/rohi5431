@@ -112,9 +112,47 @@ A full-stack stock market simulation platform with live market data, portfolio t
 
 </div>
 
-| <div align="center">**LeetCode**</div> | <div align="center">**GeeksforGeeks**</div> | <div align="center">**CodeChef**</div> |
-|:---:|:---:|:---:|
-| <div align="center">[![View LeetCode](https://img.shields.io/badge/VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/_rohi5431/)<br/><br/><strong>831</strong><br/>**PROBLEMS SOLVED**<br/><br/>**Contest Rating**<br/>1,860 · Knight<br/><br/>**Difficulty Breakdown**<br/>Easy 262 · Medium 461 · Hard 108<br/><br/>**Global Rank**<br/>64,437</div> | <div align="center">[![View GeeksforGeeks](https://img.shields.io/badge/VIEW_PROFILE-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity)<br/><br/><strong>226</strong><br/>**PROBLEMS SOLVED**<br/><br/>**Coding Score**<br/>752<br/><br/>**Difficulty Breakdown**<br/>Basic 24 · Easy 59<br/>Medium 129 · Hard 14<br/><br/>**Longest Streak**<br/>83 days<br/><br/>**POTDs Solved**<br/>88</div> | <div align="center">[![View CodeChef](https://img.shields.io/badge/VIEW_PROFILE-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/kind_cast_97)<br/><br/><strong>2★</strong><br/>**TWO-STAR CODER**<br/><br/>**Username**<br/>kind_cast_97<br/><br/>**Contest Rating**<br/>1,402<br/><br/>**Division**<br/>3</div> |
+<table width="100%" style="width:100%; min-width:100%; table-layout:fixed; font-family:Arial, Helvetica, sans-serif; font-size:16px; border-collapse:collapse;">
+  <tr>
+    <td width="33.33%" align="center" valign="top" cellpadding="14">
+      <h2>LeetCode</h2>
+      <a href="https://leetcode.com/u/_rohi5431/">
+        <img src="https://img.shields.io/badge/VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
+      </a>
+      <h1>831</h1>
+      <h3>Problems Solved</h3>
+      <hr/>
+      <p><strong>Contest Rating</strong><br/>1,860 · Knight</p>
+      <p><strong>Difficulty Breakdown</strong><br/>Easy 262 · Medium 461 · Hard 108</p>
+      <p><strong>Global Rank</strong><br/>64,437</p>
+    </td>
+    <td width="33.33%" align="center" valign="top" cellpadding="14">
+      <h2>GeeksforGeeks</h2>
+      <a href="https://www.geeksforgeeks.org/profile/rohitkarby?tab=activity">
+        <img src="https://img.shields.io/badge/VIEW_PROFILE-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
+      </a>
+      <h1>226</h1>
+      <h3>Problems Solved</h3>
+      <hr/>
+      <p><strong>Coding Score</strong><br/>752</p>
+      <p><strong>Difficulty Breakdown</strong><br/>Basic 24 · Easy 59 · Medium 129 · Hard 14</p>
+      <p><strong>Longest Streak</strong><br/>83 days</p>
+      <p><strong>POTDs Solved</strong><br/>88</p>
+    </td>
+    <td width="33.33%" align="center" valign="top" cellpadding="14">
+      <h2>CodeChef</h2>
+      <a href="https://www.codechef.com/users/kind_cast_97">
+        <img src="https://img.shields.io/badge/VIEW_PROFILE-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
+      </a>
+      <h1>2★</h1>
+      <h3>Two-Star Coder</h3>
+      <hr/>
+      <p><strong>Username</strong><br/>kind_cast_97</p>
+      <p><strong>Contest Rating</strong><br/>1,402</p>
+      <p><strong>Division</strong><br/>3</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>Statistics are based on the profile screenshots shared and may change. The LeetCode performance card is generated dynamically; visit each platform profile for the latest figures.</sub></p>
 ## Connect
