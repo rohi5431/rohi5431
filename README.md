@@ -86,20 +86,42 @@ A full-stack stock market simulation platform with live market data, portfolio t
 - Developing grounded AI workflows using retrieval, evaluation, and structured outputs.
 - Improving reliability through testing, observability, and containerized deployment.
 
-## Tech
+## Technical Skills
 
-**Languages:** Python · C++ · JavaScript · TypeScript
-
-**Backend:** FastAPI · Node.js · Express · NestJS · REST · WebSockets
-
-**Frontend:** React · Vite · Tailwind CSS
-
-**Databases & messaging:** PostgreSQL · MongoDB · MySQL · Redis · Qdrant · BullMQ · Celery
-
-**AI engineering:** LLMs · RAG · LangChain · LangGraph · Embeddings · Hybrid Search · Reranking · OCR
-
-**Tools & cloud:** Git · GitHub Actions · Docker · AWS · Google Cloud Run
-
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="22%">Area</th>
+      <th>Technologies & Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Languages</strong></td>
+      <td><code>Python</code> <code>C++</code> <code>JavaScript</code> <code>TypeScript</code></td>
+    </tr>
+    <tr>
+      <td><strong>Backend Engineering</strong></td>
+      <td><code>FastAPI</code> <code>Node.js</code> <code>Express.js</code> <code>NestJS</code> <code>REST APIs</code> <code>WebSockets</code></td>
+    </tr>
+    <tr>
+      <td><strong>Frontend Development</strong></td>
+      <td><code>React</code> <code>Vite</code> <code>Tailwind CSS</code></td>
+    </tr>
+    <tr>
+      <td><strong>Databases & Messaging</strong></td>
+      <td><code>PostgreSQL</code> <code>MongoDB</code> <code>MySQL</code> <code>Redis</code> <code>Qdrant</code> <code>BullMQ</code> <code>Celery</code></td>
+    </tr>
+    <tr>
+      <td><strong>AI Engineering</strong></td>
+      <td><code>LLMs</code> <code>RAG</code> <code>LangChain</code> <code>LangGraph</code> <code>Embeddings</code> <code>Hybrid Search</code> <code>Reranking</code> <code>OCR</code></td>
+    </tr>
+    <tr>
+      <td><strong>Tools & Cloud</strong></td>
+      <td><code>Git</code> <code>GitHub Actions</code> <code>Docker</code> <code>AWS</code> <code>Google Cloud Run</code></td>
+    </tr>
+  </tbody>
+</table>
 ## Competitive Programming & Problem Solving
 
 <div align="center">
