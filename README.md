@@ -107,7 +107,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
 ### LeetCode Performance
 
 <a href="https://leetcode.com/u/_rohi5431/">
-  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Roboto&ext=contest" alt="Rohit's LeetCode statistics" width="760"/>
+  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Roboto&ext=contest" alt="Rohit's LeetCode statistics" width="620"/>
 </a>
 
 </div>
@@ -123,7 +123,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
       <strong>PROBLEMS SOLVED</strong>
       <hr/>
       <p><strong>Contest Rating</strong><br/>1,860 · Knight</p>
-      <p><strong>Difficulty Breakdown</strong><br/>Easy 262&nbsp; · &nbsp;Medium 461&nbsp; · &nbsp;Hard 108</p>
+      <p><strong>Difficulty Breakdown</strong><br/>Easy 262 · Medium 461 · Hard 108</p>
       <p><strong>Global Rank</strong><br/>64,437</p>
     </td>
     <td align="center" valign="middle" width="33.33%">
@@ -135,7 +135,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
       <strong>PROBLEMS SOLVED</strong>
       <hr/>
       <p><strong>Coding Score</strong><br/>752</p>
-      <p><strong>Difficulty Breakdown</strong><br/>Basic 24&nbsp; · &nbsp;Easy 59<br/>Medium 129&nbsp; · &nbsp;Hard 14</p>
+      <p><strong>Difficulty Breakdown</strong><br/>Basic 24 · Easy 59<br/>Medium 129 · Hard 14</p>
       <p><strong>Longest Streak</strong><br/>83 days</p>
       <p><strong>POTDs Solved</strong><br/>88</p>
     </td>
