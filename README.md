@@ -79,18 +79,24 @@ A full-stack stock market simulation platform with live market data, portfolio t
 **Stack:** React · Node.js · FastAPI · MongoDB · Redis · Scikit-learn · Socket.IO
 
 
-## Hackathon Participation
+## Hackathon & Competition Participation
+
+### Amazon ML Challenge 2026
+
+Participated in the Amazon ML Challenge 2026 as part of **Team Heatblast**.
+
+- **Team rank:** 488
+- **Score:** 0.985844
 
 ### Vibe2Ship — Coding Ninjas × Google for Developers
 
-Participated in the Vibe2Ship event. The participation certificate is available in the repository below.
+Participated in the Vibe2Ship event. The participation certificate is available below.
 
 <p align="left">
   <a href="https://github.com/rohi5431/Vibe2Ship_Certificate/blob/main/Vibe2ShipCert_Rohit%20Kumar.pdf">
     <img src="https://img.shields.io/badge/View_Participation_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="View Vibe2Ship participation certificate"/>
   </a>
 </p>
-
 
 ## Engineering Focus
 
