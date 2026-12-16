@@ -107,7 +107,7 @@ A full-stack stock market simulation platform with live market data, portfolio t
 ### LeetCode Performance
 
 <a href="https://leetcode.com/u/_rohi5431/">
-  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Roboto&ext=contest&width=850" alt="Rohit's LeetCode statistics" width="850"/>
+  <img src="https://leetcard.jacoblin.cool/_rohi5431?theme=light&font=Roboto&ext=contest&width=1050" alt="Rohit's LeetCode statistics" width="100%"/>
 </a>
 
 </div>
